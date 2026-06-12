@@ -90,3 +90,10 @@ npm run dev
 | Print Services | http://localhost:4002/graphql |
 | Print Requests | http://localhost:4003/graphql |
 
+Ссылка на демонстрацию работы: https://drive.google.com/file/d/1pLSk9sBibJ3TBUgVvOZNLCwGdVa0MaaZ/view?usp=sharing
+
+Выполнили работу:
+
+Тихонова Марина Сергеевна, 414262
+Шарапов Иван Дмитриевич, 389871
+Шевченко Семён Олегович, 409886
