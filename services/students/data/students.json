@@ -1,0 +1,42 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "fullName": "Иванов Артём Сергеевич",
+    "groupNumber": "ИС-21-1",
+    "email": "ivanov.as@university.ru",
+    "phone": "+7 (912) 345-67-01",
+    "createdAt": "2025-09-01T09:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "fullName": "Смирнова Мария Павловна",
+    "groupNumber": "ПИ-22-2",
+    "email": "smirnova.mp@university.ru",
+    "phone": "+7 (912) 345-67-02",
+    "createdAt": "2025-09-01T09:05:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "fullName": "Кузнецов Никита Андреевич",
+    "groupNumber": "БИ-20-1",
+    "email": "kuznetsov.na@university.ru",
+    "phone": "+7 (912) 345-67-03",
+    "createdAt": "2025-09-01T09:10:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "fullName": "Зайцева Анна Дмитриевна",
+    "groupNumber": "ЭК-23-1",
+    "email": "volkova.ad@university.ru",
+    "phone": "+7 (912) 345-67-04",
+    "createdAt": "2025-09-01T09:15:00.000Z"
+  },
+  {
+    "id": "9adb1dbe-8cd3-498f-ad4e-b1a1d75ec93e",
+    "createdAt": "2026-06-12T16:41:43.164Z",
+    "fullName": "А а а",
+    "groupNumber": "r3337",
+    "email": "example@mail.com",
+    "phone": "+79119999999"
+  }
+]

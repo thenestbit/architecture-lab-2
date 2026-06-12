@@ -1,0 +1,39 @@
+{
+  "name": "university-print-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебная лабораторная: микросервисная архитектура с GraphQL Federation",
+  "scripts": {
+    "dev": "concurrently -n students,services,requests,gateway,frontend -c blue,green,yellow,magenta,cyan \"npm run dev:students\" \"npm run dev:print-services\" \"npm run dev:print-requests\" \"npm run dev:gateway\" \"npm run dev:frontend\"",
+    "dev:students": "tsx services/students/src/index.ts",
+    "dev:print-services": "tsx services/print-services/src/index.ts",
+    "dev:print-requests": "tsx services/print-requests/src/index.ts",
+    "dev:gateway": "tsx gateway/src/index.ts",
+    "dev:frontend": "vite --config apps/frontend/vite.config.ts",
+    "seed": "tsx scripts/seed.ts",
+    "check": "tsc --noEmit && vite build --config apps/frontend/vite.config.ts"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.13.8",
+    "@apollo/gateway": "^2.14.1",
+    "@apollo/server": "^5.5.1",
+    "@apollo/subgraph": "^2.14.1",
+    "graphql": "^16.11.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.6",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^10.0.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "overrides": {
+    "shell-quote": "^1.8.4",
+    "uuid": "^11.1.0"
+  }
+}
